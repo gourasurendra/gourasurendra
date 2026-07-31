@@ -30,21 +30,19 @@
 
 ```yaml
 Name       : Goura Surendra
-Role       : Software Engineer (Student)
+Role       : Web Developer (Student)
 Location   : Palukur, India 🇮🇳
 Focus      : Full Stack Development (React + Node.js)
 Learning   : Python · React.js · Node.js · REST APIs
-Portfolio  : https://gourayakobu.vercel.app
-Blog       : https://proinpythonlng.blogspot.com
+Portfolio  : https://gourayakobu-portfolio.vercel.app/
+
 ```
 
 🎯 I'm an Engineering Student passionate about building **clean, scalable web applications** that solve real-world problems. I enjoy crafting beautiful frontends with React and powering them with robust Node.js backends.
 
-- 🔭 Currently building projects under **[The Surendra Co.](https://gourayakobu.vercel.app)**
 - 🌱 Deepening my skills in **React.js**, **Node.js**, and **Python**
-- 📝 Writing Python tutorials on my **[Blog](https://proinpythonlng.blogspot.com)**
 - ⚡ Fun fact: I build everything as clean single-file, zero-dependency apps — elegance in simplicity!
-- 📫 How to reach me: **[Twitter/X](https://x.com/GouraYakob77294)**
+- 📫 How to reach me: **[LinkedIn](www.linkedin.com/in/goura-yakobu)**
 
 ---
 
