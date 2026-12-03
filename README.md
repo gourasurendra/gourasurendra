@@ -92,7 +92,7 @@ Portfolio  : https://gourayakobu-portfolio.vercel.app/
 |------------|---------------|----------|---------|
 | **The Surendra Co.** | Personal portfolio & brand hub — dark luxury aesthetic with interactive project modals | `HTML` `CSS` `JS` | [Repo](https://github.com/gourasurendra/The-Surendra-Co.) · [Live](https://gourayakobu.vercel.app) |
 | **Constitution of India** | Interactive reference of all 429 articles across 25 Parts — full-text search, Part-based navigation, dark mode & bilingual support | `HTML` `CSS` `JS` | [Repo](https://github.com/gourasurendra/Constitution-of-India) · [Live](https://gourasurendra.github.io/Constitution-of-India/) |
-| **Children's Story Book** | Colorful, responsive children's book storefront for young readers aged 4–8 | `HTML` `CSS` `JS` | [Repo](https://github.com/gourasurendra/children-story-book) |
+|
 
 </div>
 
@@ -166,7 +166,6 @@ Portfolio  : https://gourayakobu-portfolio.vercel.app/
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://gourayakobu.vercel.app)
 [![Twitter](https://img.shields.io/badge/Twitter%2FX-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/GouraYakob77294?t=NrfeWZ_vpfeD065IuecdBQ&s=09)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gourasurendra)
-[![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://proinpythonlng.blogspot.com)
 
 <!-- [UPDATE: Add LinkedIn URL when available] -->
 <!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL) -->
