@@ -92,45 +92,15 @@ Portfolio  : https://gourayakobu-portfolio.vercel.app/
 |------------|---------------|----------|---------|
 | **The Surendra Co.** | Personal portfolio & brand hub — dark luxury aesthetic with interactive project modals | `HTML` `CSS` `JS` | [Repo](https://github.com/gourasurendra/The-Surendra-Co.) · [Live](https://gourayakobu.vercel.app) |
 | **Constitution of India** | Interactive reference of all 429 articles across 25 Parts — full-text search, Part-based navigation, dark mode & bilingual support | `HTML` `CSS` `JS` | [Repo](https://github.com/gourasurendra/Constitution-of-India) · [Live](https://gourasurendra.github.io/Constitution-of-India/) |
-|
+
 
 </div>
 
 <!-- [UPDATE: Add more projects as you build them] -->
 
----
 
-## 📊 GitHub Stats
 
-<div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gourasurendra&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-&nbsp;&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gourasurendra&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gourasurendra&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" width="500"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gourasurendra&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="95%"/>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=gourasurendra&theme=tokyonight&no-frame=true&no-bg=false&margin-w=8&row=1" alt="GitHub Trophies"/>
-</div>
-
----
 
 ## 📚 Currently Learning
 
